@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMI calculator</title>
+    <title>Калькулятор ИМТ</title>
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
     <main>
-    <h1>BMI Calculator</h1>
+    <h1>Калькулятор ИМТ</h1>
 
     <form action="/calculate-bmi" method="post">
-      <label for="weight">Weight (kg)</label>
+      <label for="weight">Вес (кг)</label>
       <input id="weight" name="weight" type="number"
              min="0.01" step="any" placeholder="70" required>
 
-      <label for="height">Height (m)</label>
+      <label for="height">Рост (м)</label>
       <input id="height" name="height" type="number"
              min="0.01" step="any" placeholder="1.75" required>
 
-      <button type="submit">Calculate BMI</button>
+      <button type="submit">Рассчитать ИМТ</button>
     </form>
   </main>
 </body>

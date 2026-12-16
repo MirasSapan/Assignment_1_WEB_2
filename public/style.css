@@ -2,12 +2,16 @@
   box-sizing: border-box;
 }
 
+:root {
+  color-scheme: dark;
+}
+
 body {
   margin: 0;
   padding: 32px 16px;
   font-family: Arial, sans-serif;
-  color: #172033;
-  background: #f2f5f9;
+  color: #f1f5f9;
+  background: #101216;
 }
 
 main {
@@ -15,7 +19,7 @@ main {
   margin: 5vh auto;
   padding: 28px;
   border-radius: 16px;
-  background: white;
+  background: #1e222a;
 }
 
 h1 {
@@ -30,15 +34,28 @@ form {
 input, button {
   width: 100%;
   padding: 12px;
-  border: 1px solid #aab3c0;
+  border: 1px solid #737e90;
   border-radius: 8px;
   font: inherit;
+}
+
+input {
+  background: #13161c;
+  color: inherit;
+}
+
+input::placeholder {
+  color: #a2acbb;
+}
+
+a {
+  color: #ff9db2;
 }
 
 button {
   margin-top: 8px;
   border: 0;
-  background: #2456a6;
+  background: #ab2444;
   color: white;
   cursor: pointer;
 }
@@ -49,7 +66,27 @@ button {
   font-weight: bold;
 }
 
-.blue   { background: #dbeafe; }
-.green  { background: #dcfce7; }
-.yellow { background: #fef3c7; }
-.red    { background: #fee2e2; }
+.blue   { color: #bfdbfe; background: #193357; }
+.green  { color: #bbf7d0; background: #153c2b; }
+.yellow { color: #fde68a; background: #403519; }
+.red    { color: #fecaca; background: #482228; }
+
+figure {
+  margin: 16px 0 24px;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  max-height: 45vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+figcaption {
+  margin-top: 16px;
+  white-space: pre-line;
+  line-height: 1.45;
+  font-size: 1.125rem;
+  font-weight: bold;
+}
