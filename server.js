@@ -114,7 +114,7 @@ const pairs = [
     comment: "Емае это что"
   }
 ];
-const port = Number(process.env.PORT || 3000);
+const port = 3000;
 const publicDir = path.join(__dirname, 'public');
 
 app.use(express.urlencoded({ extended: false }));
@@ -182,5 +182,5 @@ function page(title, content) {
 }
 
 app.listen(port, '127.0.0.1', () => {
-  console.log(`Калькулятор запущен на http://127.0.0.1:${port}`);
+  console.log(`http://127.0.0.1:${port}`);
 });
